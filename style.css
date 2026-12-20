@@ -497,3 +497,76 @@ section {
     background-color: #9333ea;
     color: white;
 }
+/* Responsive Website Design */
+
+/* Tablets */
+
+@media (max-width: 992px) {
+
+    .games-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .categories-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-section {
+        padding: 80px 7%;
+    }
+}
+
+/* Mobile Phones */
+
+@media (max-width: 600px) {
+
+    .games-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .categories-container {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .newsletter-form {
+        flex-direction: column;
+    }
+
+    .newsletter-form input {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .newsletter-form button {
+        width: 100%;
+    }
+
+    .section-heading h2,
+    .about-content h2,
+    .newsletter-content h2 {
+        font-size: 28px;
+    }
+
+    .games-section,
+    .categories-section {
+        padding: 60px 5%;
+    }
+
+    .about-section,
+    .newsletter-section {
+        padding: 60px 6%;
+    }
+
+    .game-card {
+        padding: 25px 18px;
+    }
+}
