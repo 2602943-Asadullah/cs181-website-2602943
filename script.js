@@ -91,9 +91,35 @@ function renderGames(gameList = games) {
 }
 
 // Initial display
+function renderGames(gameList = games) {
+
+    const gamesContainer =
+        document.getElementById("gamesContainer");
+
+    gamesContainer.innerHTML = "";
+
+    gameList.forEach(function(game) {
+
+        const gameCard = document.createElement("div");
+
+        gameCard.classList.add("game-card");
+
+        gameCard.innerHTML = `
+            <img src="${game.image}" alt="${game.name}">
+            <h3>${game.name}</h3>
+            <p>${game.category}</p>
+            <p>${game.description}</p>
+        `;
+
+        gamesContainer.appendChild(gameCard);
+
+    });
+}
+
 renderGames();
 
-// Search games
+// Search Games
+
 const gameSearch = document.getElementById("gameSearch");
 
 gameSearch.addEventListener("input", function() {

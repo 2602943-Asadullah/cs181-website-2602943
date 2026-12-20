@@ -586,3 +586,29 @@ section {
     border-radius: 8px;
     margin-bottom: 15px;
 }
+/* Game Search */
+
+.search-container {
+    margin: 25px auto 35px;
+    max-width: 500px;
+}
+
+.search-container input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 15px 20px;
+    border: 1px solid #444;
+    border-radius: 30px;
+    background-color: #202033;
+    color: white;
+    font-size: 15px;
+    outline: none;
+}
+
+.search-container input:focus {
+    border-color: #a855f7;
+}
+
+.search-container input::placeholder {
+    color: #999;
+}
