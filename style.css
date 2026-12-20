@@ -152,3 +152,36 @@ footer {
     color: #c084fc;
     outline: 2px solid #a855f7;
 }
+/* Featured Games Section */
+
+.games-section {
+    padding: 80px 8%;
+    background-color: #151522;
+    text-align: center;
+}
+
+.section-heading {
+    margin-bottom: 40px;
+}
+
+.section-subtitle {
+    color: #a855f7;
+    font-weight: bold;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.section-heading h2 {
+    font-size: 36px;
+    margin: 10px 0;
+}
+
+.section-heading p:last-child {
+    color: #aaa;
+}
+
+.games-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}

@@ -15,7 +15,26 @@ navigationLinks.forEach(function(link) {
         console.log("Navigating to:", link.textContent);
     });
 });
-git add .
-git commit -m "Improve navigation and add interactive links"
-git push origin main
 
+const heroHeading = document.querySelector(".hero h1");
+
+const heroMessages = [
+    "LEVEL UP YOUR GAMING",
+    "DISCOVER NEW ADVENTURES",
+    "EXPLORE THE GAMING WORLD"
+];
+
+let messageIndex = 0;
+
+function changeHeroMessage() {
+    messageIndex++;
+
+    if (messageIndex >= heroMessages.length) {
+        messageIndex = 0;
+    }
+
+    heroHeading.innerHTML = heroMessages[messageIndex]
+        .replace("GAMING", "<span>GAMING</span>");
+}
+
+setInterval(changeHeroMessage, 5000);
