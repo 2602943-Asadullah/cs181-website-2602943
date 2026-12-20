@@ -4,73 +4,54 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Games Hub</title>
+    <meta name="description" content="Gamers Edge - Explore the ultimate gaming world.">
+    <title>Gamers Edge | Gaming Platform</title>
     <link rel="stylesheet" href="style.css">
-<script src="script.js" defer></script>
 </head>
-
 <body>
 
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">GAMERS<span>EDGE</span></h2>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#games">Games</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-<header>
-    <nav class="navbar">
-
-        <h2 class="logo">GAMES HUB</h2>
-
-        <ul class="nav-links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#games">Games</a></li>
-            <li><a href="#consoles">Consoles</a></li>
-            <li><a href="#accessories">Accessories</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-
-    </nav>
-</header>
-
-<main>
-    <section id="home">
-        <h1>Welcome to Games Hub</h1>
-        <p>Your ultimate gaming destination.</p>
-    </section>
-</main>
-
-<main>
-
-    <section id="home" class="hero">
-
-        <div class="hero-content">
-
-            <h1>
-                LEVEL UP YOUR
-                <span>GAMING</span>
-                EXPERIENCE
-            </h1>
-
-            <p>
-                Discover the latest games, consoles
-                and gaming accessories all in one place.
-            </p>
-
-            <div class="hero-buttons">
-
-                <a href="#games" class="btn-primary">
-                    Explore Games
-                </a>
-
-                <a href="#consoles" class="btn-secondary">
-                    Explore Consoles
-                </a>
-
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="tagline">WELCOME TO GAMERS EDGE</p>
+                <h1>LEVEL UP YOUR <span>GAMING</span></h1>
+                <p>Discover exciting games and explore your next adventure.</p>
+                <a href="#games" class="btn">Explore Games</a>
             </div>
+        </section>
 
-        </div>
+        <section class="games section" id="games">
+            <h2>Featured Games</h2>
+            <div id="gamesContainer" class="games-grid"></div>
+        </section>
 
-    </section>
+        <section class="about section" id="about">
+            <h2>About Gamers Edge</h2>
+            <p>Your destination for discovering exciting gaming experiences.</p>
+        </section>
 
-</main>
+        <section class="contact section" id="contact">
+            <h2>Contact Us</h2>
+            <p>Have questions? Get in touch with us.</p>
+        </section>
+    </main>
 
+    <footer>
+        <p>© <span id="year"></span> Gamers Edge. All Rights Reserved.</p>
+    </footer>
 
-
+    <script src="script.js"></script>
 </body>
 </html>
