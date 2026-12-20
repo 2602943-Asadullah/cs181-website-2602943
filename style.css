@@ -659,3 +659,62 @@ input:focus-visible {
     }
 
 }
+/* Final Website Improvements */
+
+/* Game image hover effect */
+
+.game-card {
+    overflow: hidden;
+}
+
+.game-card img {
+    transition: transform 0.4s ease;
+}
+
+.game-card:hover img {
+    transform: scale(1.05);
+}
+
+/* Better button interactions */
+
+button,
+.about-button {
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Better link appearance */
+
+a {
+    transition: color 0.3s ease;
+}
+
+/* Accessibility */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+    outline: 2px solid #a855f7;
+    outline-offset: 4px;
+}
+
+/* Selection color */
+
+::selection {
+    background-color: #9333ea;
+    color: white;
+}
+
+/* Mobile improvements */
+
+@media (max-width: 600px) {
+
+    .game-card img {
+        height: 220px;
+    }
+
+    .search-container {
+        width: 100%;
+    }
+
+}
